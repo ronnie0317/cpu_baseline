@@ -1,0 +1,10 @@
+size,backend,thread_count,latency_ms,tflops,peak_tflops,utilization_pct,warmup_iters,repeat_iters,cpu_name,cpu_quota_cores,status
+128,openblas,16,0.05527646,0.07587866517,2.56,2.964010358,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+256,openblas,16,0.10823998,0.3100003529,2.56,12.10938879,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+512,openblas,16,0.3749417,0.7159391873,2.56,27.96637451,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+1024,openblas,16,2.011319167,1.067699092,2.56,41.70699578,3,30,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+2048,openblas,16,14.2601394,1.204747633,2.56,47.0604544,3,10,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+4096,openblas,16,104.4155293,1.316269279,2.56,51.4167687,2,3,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+8192,openblas,16,787.019676,1.397057356,2.56,54.57255297,2,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+16384,openblas,16,6200.119375,1.418697365,2.56,55.41786583,1,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+32768,openblas,16,50163.64829,1.402783621,2.56,54.79623519,1,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+blas/build-*/
+llm/blas/build-*/
+
+results/*smoke*
+llm/results/*smoke*
+
+results/summary_fp32_xeon*
+llm/results/summary_llm_fp32_xeon*
+llm/results/op_summary_llm_fp32_xeon*
+
+.DS_Store

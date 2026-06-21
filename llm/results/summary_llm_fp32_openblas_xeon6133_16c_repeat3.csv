@@ -1,0 +1,4 @@
+model,backend,thread_count,total_ops,total_gemm_count,total_latency_ms,total_work_tflop,avg_tflops,avg_utilization_pct,peak_tflops,cpu_name,cpu_quota_cores,status
+DeepSeek-MoE-16B,openblas,16,9,232,840.7956427,0.8424846787,1.002008854,39.14097087,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+LLaMA-7B,openblas,16,6,71,1634.175565,1.932735283,1.182697456,46.19911936,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+Qwen2-7B,openblas,16,7,63,1734.188734,2.149631132,1.239560083,48.42031576,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok

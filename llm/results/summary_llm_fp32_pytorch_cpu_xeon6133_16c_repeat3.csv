@@ -1,0 +1,4 @@
+model,backend,thread_count,total_ops,total_gemm_count,total_latency_ms,total_work_tflop,avg_tflops,avg_utilization_pct,peak_tflops,cpu_name,cpu_quota_cores,status
+DeepSeek-MoE-16B,pytorch_cpu,16,9,232,711.5910246,0.8424846787,1.18394506,46.24785392,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+LLaMA-7B,pytorch_cpu,16,6,71,1378.557532,1.932735283,1.401998276,54.76555764,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+Qwen2-7B,pytorch_cpu,16,7,63,1499.672817,2.149631132,1.433400077,55.99219051,2.56,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok

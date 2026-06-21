@@ -1,0 +1,10 @@
+size,backend,thread_count,latency_ms,tflops,peak_tflops,utilization_pct,warmup_iters,repeat_iters,cpu_name,cpu_quota_cores,status
+128,pytorch_cpu,16,1.551768444,0.002702918734,2.56,0.1055827631,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+256,pytorch_cpu,16,0.04590546712,0.7309463143,2.56,28.5525904,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+512,pytorch_cpu,16,0.2676361986,1.002986358,2.56,39.1791546,3,100,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+1024,pytorch_cpu,16,1.654535967,1.29793712,2.56,50.70066876,3,30,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+2048,pytorch_cpu,16,12.45748363,1.379080213,2.56,53.87032082,3,10,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+4096,pytorch_cpu,16,102.7372641,1.337771204,2.56,52.25668766,2,3,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+8192,pytorch_cpu,16,728.3719983,1.509546812,2.56,58.96667233,2,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+16384,pytorch_cpu,16,5855.748644,1.502129541,2.56,58.67693519,1,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
+32768,pytorch_cpu,16,47300.66787,1.487690287,2.56,58.11290185,1,1,Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz,18.333,ok
